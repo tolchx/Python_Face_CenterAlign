@@ -1,0 +1,31 @@
+# Photo Directories
+fotos_invitados/
+fotos_invitados_aligned/
+fotos_invitados_aligned_v2/
+
+# PDF
+lista.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# YOLO Models
+*.pt
+*.onnx
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
